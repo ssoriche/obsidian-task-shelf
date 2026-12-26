@@ -23,7 +23,7 @@
 		"globals": "17.5.0",
 		"jiti": "2.7.0",
 		"tslib": "2.8.1",
-		"typescript": "^5.8.3",
+		"typescript": "^6.0.3",
 		"typescript-eslint": "8.58.1"
 	},
 	"dependencies": {
