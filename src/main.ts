@@ -4,7 +4,7 @@ import { TaskShelfModal } from './TaskShelfModal';
 import { SettingsTab } from './SettingsTab';
 
 export default class TaskShelfPlugin extends Plugin {
-    settings: TaskShelfSettings;
+    settings!: TaskShelfSettings;
 
     async onload() {
         await this.loadSettings();
